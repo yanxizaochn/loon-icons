@@ -1,6 +1,6 @@
 {
   "name": "我的图标库",
-  "description": "自己喜欢的 Loon 策略组图标：自有 Muse/LinkedIn/Pokémon + Qure Color All 310 张 + miniColor 60 张，重名 mini 版以 -mini 区分",
+  "description": "自己喜欢的 Loon 图标：自有 Muse/LinkedIn/Pokémon + Qure Color All 310 张 + miniColor 60 张 + 插件/策略组/订阅/节点专用图标 99 张（2026-12-25 补齐），重名 mini 版以 -mini 区分",
   "icons": [
     {
       "name": "Muse",
@@ -1493,6 +1493,402 @@
     {
       "name": "UN-mini.png",
       "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/UN-mini.png"
+    },
+    {
+      "name": "12306.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/12306.png"
+    },
+    {
+      "name": "123Pan.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/123Pan.png"
+    },
+    {
+      "name": "AI.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/AI.png"
+    },
+    {
+      "name": "AdblockPlus.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/AdblockPlus.png"
+    },
+    {
+      "name": "AiWu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/AiWu.png"
+    },
+    {
+      "name": "AliYunDrive.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/AliYunDrive.png"
+    },
+    {
+      "name": "Apple_Weather.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Apple_Weather.png"
+    },
+    {
+      "name": "Autohome.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Autohome.png"
+    },
+    {
+      "name": "Bahamut-2.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Bahamut-2.png"
+    },
+    {
+      "name": "Baidu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Baidu.png"
+    },
+    {
+      "name": "BaiduInputMethod.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/BaiduInputMethod.png"
+    },
+    {
+      "name": "BaiduNetdisk.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/BaiduNetdisk.png"
+    },
+    {
+      "name": "BaiduTieba.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/BaiduTieba.png"
+    },
+    {
+      "name": "BoDianMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/BoDianMusic.png"
+    },
+    {
+      "name": "BoxJS.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/BoxJS.png"
+    },
+    {
+      "name": "CaiPu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/CaiPu.png"
+    },
+    {
+      "name": "CaiYunWeather.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/CaiYunWeather.png"
+    },
+    {
+      "name": "Cainiao.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Cainiao.png"
+    },
+    {
+      "name": "CamScanner.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/CamScanner.png"
+    },
+    {
+      "name": "ChatGPT5.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ChatGPT5.png"
+    },
+    {
+      "name": "China-Operator.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/China-Operator.png"
+    },
+    {
+      "name": "ChinaMobileCloudDrive.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ChinaMobileCloudDrive.png"
+    },
+    {
+      "name": "ColorfulCloudsPro.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ColorfulCloudsPro.png"
+    },
+    {
+      "name": "CoolApk.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/CoolApk.png"
+    },
+    {
+      "name": "DJMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/DJMusic.png"
+    },
+    {
+      "name": "DanDanBuYu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/DanDanBuYu.png"
+    },
+    {
+      "name": "DeWu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/DeWu.png"
+    },
+    {
+      "name": "DiDiChuxing.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/DiDiChuxing.png"
+    },
+    {
+      "name": "Douyin.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Douyin.png"
+    },
+    {
+      "name": "Earthquake.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Earthquake.png"
+    },
+    {
+      "name": "FanQieDuanJu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/FanQieDuanJu.png"
+    },
+    {
+      "name": "FanQieNovel.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/FanQieNovel.png"
+    },
+    {
+      "name": "Feizhu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Feizhu.png"
+    },
+    {
+      "name": "Filmix.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Filmix.png"
+    },
+    {
+      "name": "Forward.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Forward.png"
+    },
+    {
+      "name": "FreeVideo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/FreeVideo.png"
+    },
+    {
+      "name": "GaodeMap.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/GaodeMap.png"
+    },
+    {
+      "name": "Guoshangguowang.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Guoshangguowang.png"
+    },
+    {
+      "name": "Hanglvzongheng.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Hanglvzongheng.png"
+    },
+    {
+      "name": "Heiliaowang.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Heiliaowang.png"
+    },
+    {
+      "name": "Himalaya.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Himalaya.png"
+    },
+    {
+      "name": "JD.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/JD.png"
+    },
+    {
+      "name": "JiaKaoBaoDian.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/JiaKaoBaoDian.png"
+    },
+    {
+      "name": "Kelee.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Kelee.png"
+    },
+    {
+      "name": "KuGouMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/KuGouMusic.png"
+    },
+    {
+      "name": "KuaiShou.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/KuaiShou.png"
+    },
+    {
+      "name": "KuaiYing.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/KuaiYing.png"
+    },
+    {
+      "name": "KuwoMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/KuwoMusic.png"
+    },
+    {
+      "name": "Lenovo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Lenovo.png"
+    },
+    {
+      "name": "Loon.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Loon.png"
+    },
+    {
+      "name": "LuckinCoffee.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/LuckinCoffee.png"
+    },
+    {
+      "name": "ManYa.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ManYa.png"
+    },
+    {
+      "name": "MangoTV.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/MangoTV.png"
+    },
+    {
+      "name": "MiaoMiao.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/MiaoMiao.png"
+    },
+    {
+      "name": "Momo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Momo.png"
+    },
+    {
+      "name": "NoUpdate.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/NoUpdate.png"
+    },
+    {
+      "name": "NongYeBank.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/NongYeBank.png"
+    },
+    {
+      "name": "PinDuoDuo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/PinDuoDuo.png"
+    },
+    {
+      "name": "QQ-2.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/QQ-2.png"
+    },
+    {
+      "name": "QQMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/QQMusic.png"
+    },
+    {
+      "name": "QiDianReading.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/QiDianReading.png"
+    },
+    {
+      "name": "QiShuiMusic.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/QiShuiMusic.png"
+    },
+    {
+      "name": "Qinqijisuanqi.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Qinqijisuanqi.png"
+    },
+    {
+      "name": "Quark.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Quark.png"
+    },
+    {
+      "name": "QuickSearch.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/QuickSearch.png"
+    },
+    {
+      "name": "Script-Hub.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Script-Hub.png"
+    },
+    {
+      "name": "ShuaiKa.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ShuaiKa.png"
+    },
+    {
+      "name": "Sub-Store1.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Sub-Store1.png"
+    },
+    {
+      "name": "Tailscale.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Tailscale.png"
+    },
+    {
+      "name": "TanHuaTV.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/TanHuaTV.png"
+    },
+    {
+      "name": "Taopiaopiao.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Taopiaopiao.png"
+    },
+    {
+      "name": "Touhou.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Touhou.png"
+    },
+    {
+      "name": "Translate.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Translate.png"
+    },
+    {
+      "name": "WPForum.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/WPForum.png"
+    },
+    {
+      "name": "WPS.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/WPS.png"
+    },
+    {
+      "name": "Wannianli.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Wannianli.png"
+    },
+    {
+      "name": "WeChatOfficialAccount.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/WeChatOfficialAccount.png"
+    },
+    {
+      "name": "WeChatUnlockLinkRestrict.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/WeChatUnlockLinkRestrict.png"
+    },
+    {
+      "name": "Weibo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Weibo.png"
+    },
+    {
+      "name": "Xianyu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Xianyu.png"
+    },
+    {
+      "name": "XiaoCanBaWangCan.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/XiaoCanBaWangCan.png"
+    },
+    {
+      "name": "Xiaoheizi.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Xiaoheizi.png"
+    },
+    {
+      "name": "Xiaoheizi1.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Xiaoheizi1.png"
+    },
+    {
+      "name": "Xiaohongshu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Xiaohongshu.png"
+    },
+    {
+      "name": "Xiaoxiong-Reject.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Xiaoxiong-Reject.png"
+    },
+    {
+      "name": "XunLei.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/XunLei.png"
+    },
+    {
+      "name": "Yan.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Yan.png"
+    },
+    {
+      "name": "YeSha.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/YeSha.png"
+    },
+    {
+      "name": "Yijietu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Yijietu.png"
+    },
+    {
+      "name": "Youjia.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Youjia.png"
+    },
+    {
+      "name": "Zhihu.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Zhihu.png"
+    },
+    {
+      "name": "Zhiyuan.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/Zhiyuan.png"
+    },
+    {
+      "name": "i4.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/i4.png"
+    },
+    {
+      "name": "iFreeTime-Fang.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/iFreeTime-Fang.png"
+    },
+    {
+      "name": "ql_logo.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/ql_logo.png"
+    },
+    {
+      "name": "rrsp.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/rrsp.png"
+    },
+    {
+      "name": "smzdm.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/smzdm.png"
+    },
+    {
+      "name": "tencent_video.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/tencent_video.png"
+    },
+    {
+      "name": "weatherkit-128x128.png",
+      "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/weatherkit-128x128.png"
     }
   ]
 }
