@@ -1897,6 +1897,14 @@
   {
    "name": "YeShaPurple",
    "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/YeShaPurple.png"
+  },
+  {
+   "name": "GitHubClassic",
+   "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/GitHubClassic.png"
+  },
+  {
+   "name": "CaiYunWeatherLige",
+   "url": "https://cdn.jsdelivr.net/gh/yanxizaochn/loon-icons@main/CaiYunWeatherLige.png"
   }
  ]
 }
